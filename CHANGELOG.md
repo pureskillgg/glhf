@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## 3.1.4
+
+### Changed
+
+- Test on Node.js 26 as well as 22 and 24, and use it to build, publish and run the example Lambda functions.
+
 ## 3.1.3
 
 ### Changed
